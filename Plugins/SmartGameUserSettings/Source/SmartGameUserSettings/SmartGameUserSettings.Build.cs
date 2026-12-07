@@ -15,10 +15,13 @@ public class SmartGameUserSettings : ModuleRules
 			"Slate",
 			"SlateCore",
 			"CommonUI"
+
 		});
 
 		PrivateDependencyModuleNames.AddRange(new string[]
 		{
-		});
+           "GameplayTags"
+
+        });
 	}
 }
