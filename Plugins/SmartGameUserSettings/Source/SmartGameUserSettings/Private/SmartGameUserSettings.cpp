@@ -1,5 +1,3 @@
-// Copyright Epic Games, Inc. All Rights Reserved.
-
 #include "SmartGameUserSettings.h"
 #include "GameplayTagsManager.h"
 #include "Misc/Paths.h"
