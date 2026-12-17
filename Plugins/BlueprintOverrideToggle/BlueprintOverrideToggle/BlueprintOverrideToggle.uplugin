@@ -1,0 +1,16 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Blueprint Override Toggle",
+	"Description": "Adds an 'Overridable in Child Blueprints' checkbox to Blueprint function details so functions can be hidden from the Override dropdown.",
+	"Category": "Editor",
+	"CanContainContent": false,
+	"Modules": [
+		{
+			"Name": "BlueprintOverrideToggle",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		}
+	]
+}
